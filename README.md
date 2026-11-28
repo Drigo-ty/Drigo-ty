@@ -1,5 +1,5 @@
 <div data-importer="image" align="center">
-  <img width="150" data-importer="image" height="150" src="https://media2.giphy.com/media/v1.Y2lkPTc5MGI3NjExcWtqdng3d3YwaXE0czA3dW1nNjFiZmV4cmZtbGoyd256aGgweG9wYSZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/WuteGiHRJRQXQXZ9j2/giphy.gif"  />
+  <img width="1500" data-importer="image" height="150" src="https://media2.giphy.com/media/v1.Y2lkPTc5MGI3NjExcWtqdng3d3YwaXE0czA3dW1nNjFiZmV4cmZtbGoyd256aGgweG9wYSZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/WuteGiHRJRQXQXZ9j2/giphy.gif"  />
 </div>
 
 <!-- Home inicial -->
